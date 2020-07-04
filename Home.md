@@ -1,1 +1,3 @@
-Welcome to the Wakfu-Builder wiki!
+# Wakfu Builder wiki
+
+[Database installation](https://github.com/Mankio/Wakfu-Builder/wiki/Database-installation)
